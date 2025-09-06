@@ -1,0 +1,110 @@
+  .app {
+      width: 800px;
+      height: 600px;
+      background: rgba(255, 255, 255, 0.2);
+      /* 半透明白色背景 */
+      backdrop-filter: blur(10px);
+      /* 背景模糊 */
+      -webkit-backdrop-filter: blur(10px);
+      /* Safari 兼容 */
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      /* 添加一层边框提升质感 */
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 30px;
+      box-sizing: border-box;
+      padding: 40px;
+  }
+
+  .topTitle {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+
+  .title {
+      font-size: 30px;
+      font-weight: bolder;
+  }
+
+  .themeChange {
+      display: flex;
+      align-items: center;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      /* 半透明白色背景 */
+      backdrop-filter: blur(10px);
+      /* 背景模糊 */
+      -webkit-backdrop-filter: blur(10px);
+      /* Safari 兼容 */
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      /* 添加一层边框提升质感 */
+      cursor: pointer;
+  }
+
+  .icon-yueliang {
+      font-size: 30px;
+      color: white;
+  }
+
+  .icon-taiyang {
+      font-size: 30px;
+      color: black;
+  }
+
+  /* 日间主题 */
+  .light {
+      background-color: white;
+      color: black;
+  }
+
+  /* 夜间主题 */
+  .dark {
+      background-color: black;
+      color: white;
+  }
+
+  .addInputBox {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+      height: 40px
+  }
+
+  .addInputBox input {
+      height: 100%;
+      flex: 1;
+      border: 0;
+      border-radius: 10px;
+      color: grey;
+      box-sizing: border-box;
+      padding-left: 20px;
+      font-size: 18px;
+  }
+
+  .addInputBox input:focus{
+    outline: none;
+    box-shadow: 0 0 8px rgba(51, 145, 223, 0.6); /* 添加阴影效果 */
+  }
+
+  .addButton {
+      height: 100%;
+      width: 80px;
+      margin-left: 20px;
+      border: 0;
+      border-radius: 10px;
+      font-size: 20px;
+      color: white;
+      /* 半透明白色背景 */
+      background-color: rgba(255,255,255,0.3);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      /* 添加一层边框提升质感 */
+      box-shadow: 0 4px 10px rgba(255,255,255,0.1);
+      cursor: pointer;
+  }
+  .todoList{
+    margin-top: 10px;
+  }
